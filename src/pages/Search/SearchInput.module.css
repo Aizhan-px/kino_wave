@@ -1,0 +1,102 @@
+.form {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0 10px;
+    margin-top: 16px;
+    gap: 10px;
+}
+
+.inputWrapper {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    font-size: 1rem;
+    outline: none;
+    background: rgba(255, 255, 255, 0.79);
+    color: #0c0c0c;
+}
+
+.input:focus-visible {
+    box-shadow: 0 0 0 2px rgba(30, 213, 169, 0.5);
+}
+
+
+.dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 100;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+}
+
+.li {
+    display: none;
+}
+
+.button {
+    min-height: 44px;
+    padding: 0 28px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(50deg, #1ed5a9, rgba(8, 32, 93, 0.84));
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.button:hover:not(:disabled) {
+    opacity: 0.85;
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 100;
+
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+
+    background: #20383d;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.item {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.item:hover {
+    background: rgba(255, 255, 255, 0.12);
+}

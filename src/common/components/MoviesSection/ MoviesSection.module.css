@@ -1,0 +1,46 @@
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.title {
+    margin: 0 0 16px;
+    font-size: 1.5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.title {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #1ed5a9, #01b4e4);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 500px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+}

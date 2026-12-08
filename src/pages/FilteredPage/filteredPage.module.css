@@ -1,0 +1,81 @@
+.page {
+    display: flex;
+    gap: 50px;
+    margin: 0 auto;
+    padding: 32px 80px;
+
+}
+.sidebar {
+    flex: 0 0 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.results {
+    flex: 1;
+    min-width: 0;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+}
+.genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.genre {
+    padding: 10px 30px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    gap: 12px;
+}
+
+.genre:hover,
+.active {
+    background:  #01b4e4;
+    color: #fff;
+}
+
+.button {
+    padding: 10px 25px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    background: #0ca860;
+}
+.button:hover,
+.active {
+    color: #ffffff;
+    background:  #01b4e4;
+    color: #fff;
+}
+
+.selectFilter {
+   padding: 10px ;
+    border-radius: 8px;
+}
+
+.selectFilter:hover,
+    .active {
+    background: #0ca860;
+        color: #fff;
+    }
+
+
+
+@media (max-width: 800px) {
+    .page {
+        flex-direction: column;
+    }
+    .sidebar {
+        flex: none;
+        gap: 24px;
+    }
+}

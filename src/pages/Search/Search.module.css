@@ -1,0 +1,41 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 25px;
+    margin: 0 auto;
+    padding: 20px ;
+}
+
+.page {
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+.search {
+    max-width: 480px;
+    margin: 0 auto 32px;
+}
+
+.p{
+    display: flex;
+
+}
+
+.empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40vh;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.empty h2 {
+    margin: 0;
+}
+
+.empty p {
+    margin: 0;
+}
