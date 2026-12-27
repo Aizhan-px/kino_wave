@@ -4,7 +4,7 @@ A movie discovery web app built on the [TMDB API](https://developer.themoviedb.o
 
 > Educational project (test assignment). Not a commercial product.
 
-
+**Live demo:** [kino-wave.vercel.app](https://kino-wave.vercel.app)
 
 ![KinoWave screenshot](Docs/screenshot.png)
 
